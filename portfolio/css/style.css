@@ -1,0 +1,16 @@
+body {
+    scroll-behavior: smooth;
+}
+
+section {
+    padding-top: 80px;
+}
+
+h1, h2 {
+    font-weight: bold;
+}
+
+#home {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+}
